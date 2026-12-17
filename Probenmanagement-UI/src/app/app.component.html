@@ -1,0 +1,62 @@
+<h1>PROBENMANAGEMENT TEST</h1>
+<div class="app-layout">
+
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-title">
+        PROBENMANAGEMENT
+      </div>
+
+      <div class="brand-subtitle">
+        Brammenbearbeitung
+      </div>
+    </div>
+
+    <nav>
+
+      <a routerLink="/dashboard"
+         routerLinkActive="active">
+        Dashboard
+      </a>
+
+      <a routerLink="/probe-neu"
+         routerLinkActive="active">
+        + Probe erfassen
+      </a>
+
+      <a routerLink="/proben"
+         routerLinkActive="active">
+        Probenübersicht
+      </a>
+
+      <a routerLink="/statistik"
+         routerLinkActive="active">
+        Auswertung
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <main class="content">
+
+    <header class="topbar">
+
+      <div>
+        Digitales Probenmanagement-System
+      </div>
+
+      <div class="user">
+        Bediener
+      </div>
+
+    </header>
+
+    <div class="page-content">
+      <router-outlet></router-outlet>
+    </div>
+
+  </main>
+
+</div>

@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+node_modules/
+dist/
+*.user
+*.db-shm
+*.db-wal
+Probenmanagement-UI/.angular/
+Probenmanagement-UI/node_modules/
+Probenmanagement-UI/dist/
